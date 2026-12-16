@@ -225,7 +225,9 @@
       "drama",
       "comedy"
     ],
-    "platforms": [],
+    "platforms": [
+      "now"
+    ],
     "rating": 8.2,
     "active": true
   },
